@@ -208,4 +208,33 @@ posts.sort((a, b) => String(b.date).localeCompare(String(a.date)));
 
 writeJson('posts.json', { posts });
 
+// Sitemap and robots.txt at the site root, so search engines find every page.
+// Keep PAGES in step with the routes in src/app/app.routes.ts.
+const PAGES = ['', 'research', 'experience', 'education', 'writing', 'photography', 'blog', 'about'];
+const siteUrl = String(site.url ?? '').replace(/\/+$/, '');
+if (!/^https:\/\//.test(siteUrl)) {
+  fail('content/site/metadata.json needs a "url" such as "https://haygenwarren.com".');
+}
+const escapeXml = (text) =>
+  text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const pageUrls = [
+  ...PAGES.map((page) => `${siteUrl}/${page}`),
+  ...posts.filter((post) => post.published).map((post) => `${siteUrl}/blog/${post.slug}`),
+];
+fs.writeFileSync(
+  path.join(ROOT, 'public', 'sitemap.xml'),
+  [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ...pageUrls.map((url) => `  <url><loc>${escapeXml(url)}</loc></url>`),
+    '</urlset>',
+    '',
+  ].join('\n'),
+);
+fs.writeFileSync(
+  path.join(ROOT, 'public', 'robots.txt'),
+  `User-agent: *\nAllow: /\n\nSitemap: ${siteUrl}/sitemap.xml\n`,
+);
+console.log(`  ✓ sitemap.xml (${pageUrls.length} pages) and robots.txt`);
+
 console.log(`\nDone — ${posts.length} post(s) processed.`);

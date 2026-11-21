@@ -5,6 +5,8 @@
 
 # Generated content assets (produced by scripts/generate-content.js at build time)
 /public/assets/generated
+/public/sitemap.xml
+/public/robots.txt
 /tmp
 /out-tsc
 /bazel-out

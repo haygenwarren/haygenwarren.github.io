@@ -222,6 +222,7 @@ Set `published: false` to draft a post without it appearing on the site.
 3. Copies each PDF listed in `content/resources/resources.json` to `public/assets/generated/resources/` with a first-page preview (made with `pdftoppm` when missing or out of date), writes `resources.json`, and adds the PDF links to the entries and talks in `experience.json`
 4. Sorts `content/writing/articles.json` newest first and writes `public/assets/generated/writing.json`
 5. Reads each `.md` file in `content/posts/`, parses YAML front matter with `gray-matter`, renders the Markdown body to HTML with `marked`, and writes `public/assets/generated/posts.json`
+6. Writes `public/sitemap.xml` (every page plus published posts) and `public/robots.txt`, using `url` from `content/site/metadata.json`
 
 Angular services (`ExperienceService`, `BlogService`, etc.) fetch these JSON files via `HttpClient` and expose them to page components via RxJS Observables.
 
@@ -230,6 +231,10 @@ Angular services (`ExperienceService`, `BlogService`, etc.) fetch these JSON fil
 ## Deployment
 
 Pushing to `main` deploys automatically via GitHub Pages. The deployment workflow copies `index.html` to `404.html` so direct links can load Angular routes, and to `research.html`, `about.html` and so on, so each page's address returns a normal response rather than the 404 fallback. When adding a route, add it to that list in `.github/workflows/deploy.yml`.
+
+### Custom domain
+
+The site is served at https://haygenwarren.com, and haygenwarren.github.io redirects there. The domain's DNS is at Cloudflare: `A` and `AAAA` records for the bare domain point at GitHub Pages, `www` is a `CNAME` to `haygenwarren.github.io`, and every record is "DNS only" (grey cloud). The domain itself is set in the repository's Settings → Pages, not in a `CNAME` file, because the site deploys from a workflow. The address also appears in the `og:` tags in `src/index.html` and as `url` in `content/site/metadata.json`, which the build uses to write `sitemap.xml` and `robots.txt`; change all three together. When adding a route, also add it to `PAGES` in `scripts/generate-content.js` so it appears in the sitemap.
 
 ### Link previews
 
