@@ -17,7 +17,8 @@
   h2 {
     font-size: 1.8rem;
     max-width: 19ch;
-    margin: 0.75rem 0 1rem;
+    // Right margin keeps a heading with no eyebrow clear of the close button on phones.
+    margin: 0.75rem 2rem 1rem 0;
   }
   p {
     color: var(--color-text-secondary);

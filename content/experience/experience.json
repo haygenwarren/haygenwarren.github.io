@@ -8,13 +8,13 @@
       "location": "",
       "startDate": "Dec 2025",
       "endDate": null,
-      "description": "I build tools that turn telescope observations into science-ready data for the next-generation Skynet Global Observatory (Skynet GO). Working with Dr. Daniel Reichart, I develop automated optical image-processing workflows and user-facing astronomical analysis tools.",
+      "description": "I conduct research under Dr. Daniel Reichart, developing scientific software for the next-generation Skynet Global Observatory (Skynet GO). My work focuses on automated optical data processing and the development of astronomical data-analysis tools.",
       "highlights": [
-        "Developed an optical data-processing pipeline that automates calibration and initial analysis of robotic telescope observations.",
-        "Integrated Python-based FITS workflows into Skynet GO’s backend, including World Coordinate System (WCS) correction, source detection, and photometric calibration using telescope metadata, image headers, and reference catalogs such as APASS.",
-        "Developed and extensively tested custom algorithms and debugging procedures to identify processing errors and improve the accuracy and reliability of automated calibration.",
-        "Upgrading and integrating 12 Astromancer analysis tools into Skynet GO, migrating the frontend from Angular 16 to React and adding backend storage and account integration for saved analyses.",
-        "Contributing to a unified Skynet Workbench that brings together Afterglow’s image-analysis capabilities and Astromancer’s data-analysis tools."
+        "Developed an optical data-processing pipeline for Skynet GO, automating the calibration and initial analysis of telescope observations to provide science-ready data.",
+        "Implemented Python-based FITS image-processing workflows into Skynet GO’s backend, including World Coordinate System (WCS) correction, source detection, and photometric calibration using telescope metadata, FITS image headers, and reference catalogs such as APASS.",
+        "Developed and extensively tested custom algorithms and debugging procedures to identify processing errors and improve the accuracy and reliability of automated calibration workflows.",
+        "Currently upgrading and integrating 12 user-facing astronomical data-analysis tools from Astromancer into Skynet GO, including the migration from Angular 16 to React and integration of backend data storage and user accounts to support saved analyses.",
+        "Contributing to the development of a unified Skynet Workbench, combining the image-analysis capabilities of Afterglow with the data-analysis tools of Astromancer."
       ],
       "tags": ["Python", "FITS", "WCS astrometry", "photometry", "React", "scientific software"]
     },
@@ -26,11 +26,11 @@
       "location": "Green Bank Observatory",
       "startDate": "Aug 2025",
       "endDate": "Aug 2025",
-      "description": "I collected and analyzed radio observations at Green Bank Observatory using the 20-meter and 40-foot telescopes. My projects explored the rotation of Andromeda, pulsar signals, and telescope instrumentation.",
+      "description": "In August 2025, I conducted research at Green Bank Observatory using its 20-meter and 40-foot radio telescopes. My projects involved the rotation of the Andromeda galaxy, pulsar observations, and telescope instrumentation.",
       "highlights": [
-        "Measured Andromeda’s rotation and produced color-coded visualizations of its rotational motion.",
-        "Detected up to 10 pulsars and used period folding to generate pulse profiles, with audio sonification to represent their radio emissions.",
-        "Designed and 3D-printed an enclosure for the 40-foot telescope’s voltage-testing system in Autodesk Fusion, contributing to an instrumentation upgrade."
+        "Measured the rotation of the Andromeda galaxy using radio observations, producing color-coded visualizations of its rotational motion.",
+        "Detected up to 10 pulsars and analyzed their periodic radio signals using period folding to generate pulse profiles and audio sonification to represent their emissions.",
+        "Designed and 3D-printed an enclosure for the 40-foot radio telescope’s voltage-testing system using Autodesk Fusion, contributing to an instrumentation upgrade."
       ],
       "tags": ["radio astronomy", "pulsars", "period folding", "sonification", "Autodesk Fusion"]
     },
@@ -42,10 +42,10 @@
       "location": "",
       "startDate": "Jan 2023",
       "endDate": "Jan 2023",
-      "description": "I designed and led a month-long project, “Investigating the Effects of Distance on Pulsar Timing and Gravitational Wave Detection,” exploring pulsar distance, pulsar timing arrays, and low-frequency gravitational-wave detection.",
+      "description": "In January 2023, I designed and led a month-long research project titled “Investigating the Effects of Distance on Pulsar Timing and Gravitational Wave Detection,” examining the relationship between pulsar distance and low-frequency gravitational-wave detection using pulsar timing arrays (PTAs).",
       "highlights": [
-        "Analyzed North American Nanohertz Observatory for Gravitational Waves (NANOGrav) datasets, comparing timing residuals from six pulsars: three relatively nearby and three distant.",
-        "Used Python, Anaconda, Jupyter Notebook, and the PINT pulsar-timing package to process observations, generate timing residuals, and visualize comparisons."
+        "Analyzed datasets from the North American Nanohertz Observatory for Gravitational Waves (NANOGrav), comparing timing residuals from six pulsars, three relatively nearby and three distant.",
+        "Utilized Python, Anaconda, Jupyter Notebook, and the PINT pulsar-timing package to process NANOGrav datasets, generate timing residuals, and visualize results for comparison."
       ],
       "tags": ["Python", "NANOGrav", "PINT", "pulsar timing", "gravitational waves"]
     },
@@ -57,10 +57,10 @@
       "location": "Green Bank Observatory",
       "startDate": "Aug 2026",
       "endDate": "Aug 2026",
-      "description": "I returned to Green Bank Observatory as an instructor, helping students operate the 20-meter and 40-foot radio telescopes and work through two observational research projects.",
+      "description": "I returned to Green Bank Observatory in August 2026 as an instructor, guiding students through the operation of the 20-meter and 40-foot radio telescopes and the collection and analysis of observational data for two research projects.",
       "highlights": [
-        "Supervised observational data collection and analysis, guiding students through multi-frequency radio observations and trigonometric methods to investigate the Milky Way’s structure and curvature.",
-        "Helped students observe a partial solar eclipse and develop Python algorithms to rapidly process and interpret the radio observations."
+        "Guided students through the acquisition of multi-frequency radio observations and the application of trigonometric methods to investigate the structure and curvature of the Milky Way.",
+        "Assisted students in observing a partial solar eclipse, guiding the development of Python-based data-processing algorithms to rapidly analyze radio observations and interpret their results."
       ],
       "tags": [
         "teaching",
@@ -78,10 +78,10 @@
       "location": "UNC–Chapel Hill",
       "startDate": "Jan 2026",
       "endDate": "May 2026",
-      "description": "I helped undergraduate students learn astrophotography, astronomical observing, and data analysis using the Skynet Robotic Telescope Network.",
+      "description": "As an undergraduate teaching assistant for ASTR 110, I taught students astronomical concepts through the use of Skynet telescopes and assisted with observations and data analysis.",
       "highlights": [
-        "Guided students through observations and analysis with Afterglow and Astromancer, answering technical questions and explaining scientific concepts during class.",
-        "Evaluated weekly assignments and provided feedback on students’ work."
+        "Guided students through astronomical observations and data analysis using Afterglow and Astromancer, answering questions on technical and scientific concepts during class.",
+        "Evaluated and graded weekly student assignments and provided feedback on submitted work."
       ],
       "tags": ["teaching", "astrophotography", "Skynet", "Afterglow", "Astromancer"]
     },
@@ -93,13 +93,13 @@
       "location": "",
       "startDate": "May 2025",
       "endDate": null,
-      "description": "At Goshen Engineering, I work on manufacturing processes, mechanical design, and automation projects. I also support the company’s implementation of an ISO 9001 quality management system.",
+      "description": "My work at Goshen Engineering has focused on the optimization of manufacturing processes, mechanical design, and automation, as well as the implementation of a company-wide ISO 9001 quality management system.",
       "highlights": [
-        "Developing controlled documentation for design, manufacturing, administrative, and quality processes.",
-        "Improved steel part production by researching thermal properties and calculating powder-coat oven temperatures and bake-time ranges.",
-        "Designed a custom stack-rack system in Autodesk Fusion to improve part organization, storage capacity, and material handling.",
-        "Collaborated with automation engineers on a robot cell for a CNC ironworker and an automated machining system, evaluating end effectors and components with vendors.",
-        "Developing an internal part-cost estimating application with Python, Autodesk APIs, and web technologies to automate manufacturing cost estimates and streamline customer quotes."
+        "Developed standardized, controlled process documentation in collaboration with personnel across manufacturing, design, administrative, and quality departments.",
+        "Applied heat-transfer principles and material-property analysis to optimize powder-coat oven temperatures and calculate revised bake-time ranges for steel components.",
+        "Designed a custom stack-rack system in Autodesk Fusion to improve part organization, storage capacity, and material-handling efficiency.",
+        "Collaborated with automation engineers to design a robot cell for a CNC ironworker and implement an automated machining system; evaluated robot end effectors and components with third-party vendors.",
+        "Developing an internal part-cost estimating application using Python, Autodesk APIs, and web technologies to automate aspects of manufacturing cost estimation and streamline the customer quoting process."
       ],
       "tags": [
         "manufacturing",
@@ -119,13 +119,13 @@
       "location": "",
       "startDate": "Apr 2021",
       "endDate": null,
-      "description": "I lead news coverage at NASASpaceflight, working with writers and editors to report on astrophysics and spaceflight. Alongside writing and editing, I interview scientists and mission teams and provide live launch commentary.",
+      "description": "I serve as News Director at NASASpaceflight, where I oversee the writing and publication of articles on astrophysics and spaceflight. I also write articles, interview scientists and engineers, and provide commentary during live launch coverage.",
       "highlights": [
-        "Managing more than 20 writers and editors, overseeing editorial planning, assignments, publication schedules, regular meetings, hiring practices, and personnel decisions.",
-        "Authored more than 180 articles on astrophysics, astronomy, and spaceflight, explaining subjects such as orbital mechanics, telescope technology, and rocket propulsion for a broad audience.",
-        "Edited and published more than 150 articles, reviewing factual accuracy, grammar, and formatting while maintaining editorial standards.",
-        "Provided on-site launch coverage of the Psyche and Nancy Grace Roman Space Telescope missions in Florida, interviewing mission teams, participating in press conferences, and providing live commentary.",
-        "Hosted major launch broadcasts, including the James Webb Space Telescope and Artemis I, each exceeding 1.3 million views."
+        "Manage a team of 20+ writers and editors, overseeing editorial planning, article assignments, publication schedules, regular meetings, hiring practices, and personnel decisions.",
+        "Authored over 180 articles covering astrophysics, astronomy, and spaceflight, communicating complex scientific and technical subjects, including orbital mechanics, telescope technologies, and rocket propulsion, to a broad audience.",
+        "Edited and published over 150 articles covering astrophysics and spaceflight, reviewing content for factual accuracy, grammar, and formatting while maintaining editorial standards.",
+        "Traveled to Florida to provide on-site launch coverage of the Psyche and Nancy Grace Roman Space Telescope missions, interviewing mission team members, participating in press conferences, and providing live commentary.",
+        "Hosted and provided commentary for major launch livestreams, including the James Webb Space Telescope and Artemis I, with each broadcast exceeding 1.3 million views."
       ],
       "tags": [
         "science communication",
@@ -144,12 +144,12 @@
       "startDate": "Apr 2026",
       "endDate": null,
       "url": "https://mission-atlas.net",
-      "description": "I independently developed and deployed an interactive web application documenting more than 100 space missions and 125 spacecraft. Mission Atlas combines a searchable mission archive with a true-scale solar system map and interactive data visualizations.",
+      "description": "I independently developed Mission Atlas, an interactive web application documenting over 100 space missions and 125 spacecraft. The application allows users to explore mission histories and spacecraft trajectories on a true-scale map of the solar system.",
       "highlights": [
-        "Built the application with Next.js, React, TypeScript, Prisma, and PostgreSQL.",
-        "Used Keplerian orbital mechanics and Hermite interpolation to visualize spacecraft trajectories, including animated mission replays for 57 missions.",
-        "Created automated import pipelines for NASA/JPL Horizons ephemerides and GCAT spacecraft catalog data, providing daily trajectory updates.",
-        "Built customizable filters, charts, and shareable views for exploring historical and ongoing missions, with GitHub and Vercel CI/CD workflows for linting, type checking, and database migrations."
+        "Developed and deployed the application using Next.js, React, TypeScript, Prisma, and PostgreSQL.",
+        "Utilized Keplerian orbital mechanics and Hermite interpolation to visualize spacecraft trajectories, including animated mission replays for 57 missions.",
+        "Integrated ephemeris data from NASA/JPL Horizons and spacecraft catalog data from GCAT through automated import pipelines, providing daily updates to spacecraft trajectories.",
+        "Created customizable filters, charts, and shareable views for exploring historical and ongoing space missions, and implemented GitHub and Vercel CI/CD workflows for linting, type checking, and database migrations."
       ],
       "tags": ["Next.js", "React", "TypeScript", "PostgreSQL", "Prisma", "orbital mechanics"]
     },
@@ -161,10 +161,10 @@
       "location": "",
       "startDate": "May 2025",
       "endDate": "Aug 2025",
-      "description": "I worked with a 12-person interdisciplinary team to develop a competitive $10,000 technical proposal for a new astronaut health-monitoring technology.",
+      "description": "I collaborated with a 12-person interdisciplinary team to develop a competitive $10,000 technical proposal for a novel astronaut health-monitoring technology.",
       "highlights": [
-        "Researched minimally invasive wearable health-monitoring technologies and evaluated existing approaches to inform the proposed system’s design.",
-        "Served as a secondary reviewer on a technical proposal review panel, checking submissions against solicitation requirements, scoring them with standardized rubrics, and providing feedback to proposal teams."
+        "Conducted research on existing minimally invasive wearable health-monitoring technologies, evaluating available approaches to inform the design of the team’s proposed system.",
+        "Served as a secondary reviewer on a technical proposal review panel, evaluating submissions against solicitation requirements, assigning scores using standardized rubrics, and providing feedback to proposal teams."
       ],
       "tags": ["technical proposals", "technology research", "proposal review", "astronaut health"]
     },
@@ -176,10 +176,10 @@
       "location": "",
       "startDate": "May 2024",
       "endDate": "Aug 2024",
-      "description": "I led an interdisciplinary team of more than 10 students, engineers, and scientists through the conceptual design of a NASA Discovery-class lunar rover mission.",
+      "description": "As project manager, I led an interdisciplinary team of 10+ students, engineers, and scientists through the conceptual design and development of a NASA Discovery-class lunar rover mission.",
       "highlights": [
-        "Coordinated scientific objectives, instrument selection, rover structural design, mission requirements, and budgeting.",
-        "Directed the Mission Concept Review, System Requirements Review, Mission Definition Review, and Preliminary Design Review documentation; the final PDR exceeded 220 pages.",
+        "Oversaw and coordinated the selection of scientific objectives and instrumentation, rover structural design, mission requirements, and budgeting.",
+        "Directed the preparation of Mission Concept Review (MCR), System Requirements Review (SRR), Mission Definition Review (MDR), and Preliminary Design Review (PDR) documentation, with the final PDR exceeding 220 pages.",
         "Coordinated regular technical meetings and collaborated with NASA scientists, engineers, and program personnel throughout the mission-design process."
       ],
       "tags": ["mission design", "project management", "science planning", "systems engineering"]
@@ -192,11 +192,11 @@
       "location": "",
       "startDate": "Aug 2021",
       "endDate": "May 2023",
-      "description": "I led and contributed to three high-powered rocket projects at the North Carolina School of Science and Mathematics, working with student team members and engineering mentors from design through construction.",
+      "description": "As captain of the high-powered rocketry team at the North Carolina School of Science and Mathematics, I led and contributed to the design, development, and construction of three high-powered rockets.",
       "highlights": [
-        "Helped develop BRRDS, the first NCSSM rocket to exceed Mach 1; Phoenix, designed to deploy a controllable UAV at apogee; and OneStone, NCSSM’s first two-stage high-powered rocket.",
-        "Coordinated weekly meetings, documented technical discussions, and tracked progress toward design objectives.",
-        "Wrote grant proposals and technical documentation to secure funding for rocket development, team travel, and public outreach."
+        "Contributed to the development of BRRDS, the first NCSSM rocket to exceed Mach 1; Phoenix, designed to deploy a controllable uncrewed aerial vehicle (UAV) at apogee; and OneStone, NCSSM’s first two-stage high-powered rocket.",
+        "Coordinated weekly meetings with student team members and engineering mentors, documenting technical discussions and tracking progress toward design objectives.",
+        "Authored grant proposals and technical documentation to secure funding for rocket development, team travel, and public outreach activities."
       ],
       "tags": ["high-powered rocketry", "engineering design", "team leadership", "grant writing"]
     }

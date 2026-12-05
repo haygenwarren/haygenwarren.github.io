@@ -21,7 +21,8 @@ let nextId = 0;
   styleUrl: './contact-request.scss',
 })
 export class ContactRequestComponent {
-  eyebrow = input("Let's connect");
+  /** Small label above the heading; omitted when empty. */
+  eyebrow = input('');
   heading = input.required<string>();
   description = input.required<string>();
   /** Subject line of the email draft. */

@@ -8,7 +8,7 @@
       "location": "Chapel Hill, NC",
       "startDate": "Aug 2023",
       "endDate": "May 2027 (expected)",
-      "description": "I am studying physics with a focus on astrophysics at UNC–Chapel Hill, with an expected graduation in May 2027. My coursework connects numerical methods and fundamental physics with astronomical observations and analysis.",
+      "description": "I am currently a senior at the University of North Carolina at Chapel Hill, where I expect to graduate in May 2027 with a B.S. in Physics with a concentration in astrophysics.",
       "highlights": [],
       "courses": [
         "Numerical Techniques",
@@ -26,7 +26,7 @@
       "location": "Durham, NC",
       "startDate": "Aug 2021",
       "endDate": "May 2023",
-      "description": "I completed my last two years of high school at NCSSM, a public residential high school focused on science, technology, engineering, and mathematics. There I captained the high-powered rocketry team and completed my first astrophysics research project, on pulsar timing and gravitational-wave detection.",
+      "description": "I spent my last two years of high school at the North Carolina School of Science and Mathematics, a public residential high school focused on STEM education. While at NCSSM, I served as captain of the high-powered rocketry team and conducted my first astrophysics research project on pulsar timing and gravitational-wave detection.",
       "highlights": [],
       "courses": [
         "Astrophysics",
@@ -51,7 +51,7 @@
       "name": "Honors Carolina",
       "startDate": "Aug 2023",
       "endDate": null,
-      "description": "Selected for UNC–Chapel Hill’s undergraduate honors program, which admits approximately 10% of each incoming class."
+      "description": "Selected for UNC–Chapel Hill’s highly selective undergraduate honors program, which admits approximately 10% of each incoming class."
     }
   ]
 }

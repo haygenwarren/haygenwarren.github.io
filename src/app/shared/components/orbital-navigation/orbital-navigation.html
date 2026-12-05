@@ -34,7 +34,7 @@
       <h1 tabindex="-1" id="home-title">
         Haygen Warren<span class="name-dot" aria-hidden="true">.</span>
       </h1>
-      <p>Student. Photographer. Writer.</p>
+      <p>Physics student, writer, and film photographer.</p>
     </div>
     @for (destination of destinations; track destination.path; let i = $index) {
       @if (destination.external) {
@@ -85,10 +85,12 @@
   @if (hovered(); as destination) {
     <p class="destination-note">{{ destination.note }}</p>
   } @else if (aboutHint()) {
-    <p class="destination-note">A little about me.</p>
+    <p class="destination-note">A bit about me and my work.</p>
   } @else {
     <p>
-      Pick an orbit. See where it takes you.<span class="caption-star" aria-hidden="true">✧</span>
+      Explore my research, work, and other interests.<span class="caption-star" aria-hidden="true"
+        >✧</span
+      >
     </p>
   }
 </div>

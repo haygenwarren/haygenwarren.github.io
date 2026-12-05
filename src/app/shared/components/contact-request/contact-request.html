@@ -8,7 +8,9 @@
   <button class="dialog-close" type="button" [attr.aria-label]="closeLabel()" (click)="close()">
     ×
   </button>
-  <span class="dialog-eyebrow">{{ eyebrow() }}</span>
+  @if (eyebrow()) {
+    <span class="dialog-eyebrow">{{ eyebrow() }}</span>
+  }
   <h2 [id]="id + '-title'">{{ heading() }}</h2>
   <p [id]="id + '-description'">{{ description() }}</p>
   <form (submit)="request($event, email.value, message.value)">
@@ -34,16 +36,15 @@
       required
     ></textarea>
     <p class="email-note">
-      This opens your email app with a request addressed to haygenwarren&#64;gmail.com. Send it
-      there when you're ready.
+      This will open a draft in your email app addressed to haygenwarren&#64;gmail.com. You can
+      review and send it there.
     </p>
     <button class="request-button" type="submit">
       Open email draft <span aria-hidden="true">↗</span>
     </button>
     @if (draftOpened()) {
       <p class="draft-status" role="status">
-        Continue in your email app to send your request. You can also email
-        haygenwarren&#64;gmail.com directly.
+        Send your request through your email app, or email haygenwarren&#64;gmail.com directly.
       </p>
     }
   </form>

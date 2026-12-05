@@ -10,7 +10,7 @@ On the first visit to Home in a page session, one of four short arrivals plays: 
 
 Research, Work and Education are split into sections by pill tabs (`shared/components/pill-tabs`). The open tab is kept in the URL fragment, so `/research#talks` or `/education#awards` links straight to it.
 
-Résumé / CV on the homepage and "Let's connect" on the Photography page (commission enquiries) open the same native dialog (`shared/components/contact-request`) with email and message fields. Submitting opens a prefilled email draft to Haygen; the visitor sends it in their own email app. The site does not send email or store requests.
+Résumé / CV on the homepage and "Contact me" on the Photography page (commission enquiries) open the same native dialog (`shared/components/contact-request`) with email and message fields. Submitting opens a prefilled email draft to Haygen; the visitor sends it in their own email app. The site does not send email or store requests.
 
 ---
 
